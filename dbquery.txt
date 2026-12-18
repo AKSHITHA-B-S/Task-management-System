@@ -1,0 +1,25 @@
+﻿mysql : mysql: [Warning] 
+Using a password on the 
+command line interface 
+can be insecure.
+At line:1 char:106
++ ... r 8.4\bin"; mysql 
+-u root -proot taskdb 
+--execute="SELECT 
+id,username ...
++                 ~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (m  
+  ysql: [Warning...an b   
+ e insecure.:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+id	username	password	role	status
+1	chandu	1234	NULL	NULL
+2			NULL	NULL
+6	chandrika	chan@123	NULL	NULL
